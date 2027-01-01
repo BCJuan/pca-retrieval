@@ -1,2 +1,5 @@
-*.pyc
-*.egg-info/*
+**/*.pyc
+**/*.egg-info/*
+
+**/datasets/**
+**/*.ipynb_checkpoints/
